@@ -1,8 +1,6 @@
 name: Build and deploy .NET Core application to Web App projectQuotesWebApi with API Management Service projectQuotesWebApiapi-projectQuotesWebApi
 on:
-  push:
-    branches:
-    - master
+  workflow_dispatch:
 permissions:
   id-token: write
   contents: read
